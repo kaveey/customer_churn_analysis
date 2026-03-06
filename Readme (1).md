@@ -1,0 +1,101 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "65897766-5906-4737-9d89-90110bf0fc38",
+   "metadata": {},
+   "source": [
+    "# Customer Churn Analysis\n",
+    "\n",
+    "## Project Overview\n",
+    "Analysis of customer churn patterns across 64,374 customers using SQL and Power BI.\n",
+    "The overall churn rate is 47.4% this project identifies the key drivers behind\n",
+    "customer churn and flags at-risk customers before they leave.\n",
+    "\n",
+    "## Key Findings\n",
+    "- 47.4% overall churn rate, nearly 1 in 2 customers lost\n",
+    "- Customers with 5+ support calls churn at 60.9% vs 25.5% for those with fewer\n",
+    "- Payment delay is the strongest predictor of churn (correlation: +0.557)\n",
+    "- Monthly contract customers churn at 51.6% vs 44% for quarterly\n",
+    "- Female customers churn at 55% vs 38.6% for male customers\n",
+    "- 602 active customers currently flagged as high risk\n",
+    "\n",
+    "## Tools Used\n",
+    "- **SQL** — data querying and analysis via Jupyter Notebook (SQLite)\n",
+    "- **Power BI** — dashboard and visualisations\n",
+    "- **Excel/CSV** — raw dataset\n",
+    "\n",
+    "## Project Structure\n",
+    "customer-churn-analysis/\n",
+    "├── data/\n",
+    "│   └── customer_churn_datasettestingmaster.csv\n",
+    "├── notebooks/\n",
+    "│   └── customer_churn_sql.ipynb\n",
+    "├── outputs/\n",
+    "│   ├── customer_churn_analysis.pptx\n",
+    "│   └── customer_churn_mysql.sql\n",
+    "└── README.md\n",
+    "\n",
+    "## SQL Queries Covered\n",
+    "1. Overall churn rate\n",
+    "2. Average age of churned vs retained customers\n",
+    "3. Support calls vs churn rate\n",
+    "4. Churn rate by contract length\n",
+    "5. Churn rate by subscription type\n",
+    "6. Churn rate by gender\n",
+    "7. Churn rate by age group\n",
+    "8. Key metrics — churned vs retained\n",
+    "9. Payment delay buckets\n",
+    "10. Contract length × subscription type cross segment\n",
+    "11. High risk active customers\n",
+    "12. Churn rate by tenure segment\n",
+    "13. Full summary dashboard\n",
+    "\n",
+    "## How to Run the SQL Notebook\n",
+    "1. Download or clone this repository\n",
+    "2. Install Jupyter Notebook if you do not have it\n",
+    "   pip install notebook\n",
+    "3. Place the CSV file in the same folder as the notebook\n",
+    "4. Open Jupyter Notebook\n",
+    "   jupyter notebook\n",
+    "5. Open customer_churn_sql.ipynb and run all cells top to bottom\n",
+    "\n",
+    "## Dataset\n",
+    "64,374 customer records with 12 features:\n",
+    "- CustomerID, Age, Gender, Tenure\n",
+    "- Usage Frequency, Support Calls, Payment Delay\n",
+    "- Subscription Type, Contract Length\n",
+    "- Total Spend, Last Interaction, Churn"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "7d30f8d0-7f7b-401d-99b1-e6cabc5c2704",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
